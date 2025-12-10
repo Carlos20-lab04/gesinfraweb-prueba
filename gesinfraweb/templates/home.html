@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="jumbotron">
+    <h1 class="display-4">Bienvenido a GESINFRA-WEB</h1>
+    <p class="lead">Sistema de gestión integral para la Universidad Nacional de Loja</p>
+    <hr class="my-4">
+    <p>Gestiona estudiantes, equipos y accesibilidad en un solo lugar.</p>
+    <a class="btn btn-primary btn-lg" href="{% url 'lista_estudiantes' %}" role="button">Comenzar</a>
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Registro de Calificaciones</h5>
+                <p class="card-text">Gestiona estudiantes, profesores, cursos y calificaciones.</p>
+                <a href="{% url 'lista_estudiantes' %}" class="btn btn-primary">Ir a Calificaciones</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Inventario de Equipos</h5>
+                <p class="card-text">Controla el inventario de equipos tecnológicos y mantenimientos.</p>
+                <a href="{% url 'lista_equipos' %}" class="btn btn-primary">Ir a Inventario</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Accesibilidad</h5>
+                <p class="card-text">Gestiona requisitos de accesibilidad y evaluaciones.</p>
+                <a href="{% url 'lista_requisitos' %}" class="btn btn-primary">Ir a Accesibilidad</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
